@@ -1,0 +1,1 @@
+game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame=workspace.Live["Weakest Dummy"].HumanoidRootPart.CFrame
